@@ -1,6 +1,6 @@
 # Delivery problems
 
-Use this for late, stalled, failed, returned, or lost parcels, wrong or damaged items, and payment disputes about delivery. Laws and platform rules mentioned here are in [rules.md](rules.md) with their official sources; name the country or platform and give the link when you rely on one.
+Use this for late, stalled, failed, returned, or lost parcels, wrong or damaged items, and payment disputes about delivery. Laws and platform rules mentioned here are in [rules.md](rules.md) with their official sources; name the country or platform and the source when you rely on one.
 
 ## First, the facts
 
@@ -35,14 +35,14 @@ From DSers: the order date, when the supplier shipped, the tracking events (`DSe
 
 ## PayPal "item not received", but tracking shows delivered
 
-1. Check that the delivery address in the tracking matches the address on the PayPal Transaction Details page. [PayPal Seller Protection](https://www.paypal.com/us/cshelp/article/what-is-paypal-seller-protection-help156) requires shipping to that address and valid proof of shipment or delivery; give the user that link and tell them to read the full requirements before assuming they are covered.
+1. Check that the delivery address in the tracking matches the address on the PayPal Transaction Details page. PayPal Seller Protection requires shipping to that address and valid proof of shipment or delivery; tell the user to read PayPal's full requirements before assuming they are covered.
 2. If the tracking only covers the journey to the destination country, get the local carrier's number that shows delivery.
 3. Reply in the dispute with the carrier, tracking number, delivery date, and delivery address, and attach the tracking page. Ask the customer politely to check with neighbours, household members, and the building's mailroom, and offer to open a trace with the carrier.
-4. If the addresses do not match or there is no delivery scan, the evidence is weak; refunding may cost less than losing the case. PayPal does not return its fee on a refund ([PayPal fees](https://www.paypal.com/us/webapps/mpp/merchant-fees)).
+4. If the addresses do not match or there is no delivery scan, the evidence is weak; refunding may cost less than losing the case. PayPal does not return its fee on a refund; when you say so, say it is stated on PayPal's merchant fees page.
 
 ## Card chargeback through Shopify Payments
 
-- The seller responds on the order page in the Shopify admin before the deadline shown there. Shopify's guide: [chargebacks](https://help.shopify.com/en/manual/payments/chargebacks).
+- The seller responds on the order page in the Shopify admin before the deadline shown there. The Shopify Help Center has a guide to chargebacks.
 - Evidence: the order details, the product page as the customer saw it, the policy the customer agreed to, tracking showing delivery to the order address, and every message with the customer.
 - A refund cannot be issued while the chargeback is open. If the customer should get the money back, accept the chargeback, or ask the customer to withdraw it and then refund.
 - If the bank has only sent an inquiry, a full refund prevents a chargeback; a partial refund does not.

@@ -1,10 +1,10 @@
 # About DSers and DSers MCP
 
-Use these words when the user asks what DSers or DSers MCP is, or what DSers MCP can do. They are the description DSers publishes for its connector in the Claude directory (https://claude.ai/directory/dsers). Do not add claims about DSers that are not here, on the DSers website, or in what a DSers tool returned.
+Use these words when the user asks what DSers or DSers MCP is, or what DSers MCP can do. They are the description DSers publishes for its connector in the Claude directory. Do not add claims about DSers that are not here, on the DSers website, or in what a DSers tool returned.
 
 ## DSers
 
-DSers is an ecommerce platform founded in 2018 that helps sellers spend less time on repetitive operations and more time building their business — supporting dropshipping and wholesale through connected sourcing, automation, and fulfillment workflows. As an official Alibaba Group partner, DSers supports 10M+ dropshippers, with 100M+ SKUs in the product pool and 300M+ orders processed. DSers supports sourcing across AliExpress, 1688.com, Alibaba.com, and the DSers Agent Network, giving sellers transparent options as their sourcing needs evolve.
+DSers is an ecommerce platform founded in 2018 that helps sellers spend less time on repetitive operations and more time building their business — supporting dropshipping and wholesale through connected sourcing, automation, and fulfillment workflows. As an official Alibaba Group partner, DSers supports 10M+ dropshippers, with 100M+ SKUs in the product pool and 300M+ orders processed. DSers supports sourcing across AliExpress, 1688, Alibaba, and the DSers Agent Network, giving sellers transparent options as their sourcing needs evolve.
 
 Technology should understand more, automate more, and stay dependable—so people can focus on judgment, creativity, relationships, and growth.
 
@@ -22,10 +22,3 @@ What you can do with DSers MCP:
 - **Control tracking and buyer updates**: Inspect package events, refresh supplier tracking, synchronize or replace store tracking numbers, and send buyer notifications.
 
 DSers MCP works alongside the DSers dashboard.
-
-## Links
-
-- DSers MCP documentation: https://www.dsers.com/en/mcp-server
-- About DSers: https://www.dsers.com/en/about-us
-- Support: support@dserspro.com
-- Privacy policy: https://www.dsers.com/en/privacy

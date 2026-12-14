@@ -2,10 +2,10 @@
 name: package-tracking
 description: "Tracks a dropshipping seller's DSers parcels after the supplier ships and deals with delivery problems: where a package is, which parcels are stuck, late, failed, or returned, refreshing stale tracking, sending tracking numbers to the store, replacing wrong tracking numbers, notifying Shopify buyers, and handling late or lost parcels, wrong or damaged items, PayPal 'item not received' disputes, and card chargebacks, with messages to customers. Use when the user asks where an order or package is, why tracking has not moved, which shipments have problems, why an order is not marked fulfilled in the store, or how to answer a customer or dispute about delivery. Not for orders the supplier has not shipped yet (order-fulfillment)."
 license: MIT
-compatibility: "Requires the DSers connector (https://ai.dsers.com/mcp) and a DSers plan that includes MCP Connection."
+compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.6"
+  version: "0.1.7"
 ---
 
 # Package tracking
@@ -72,7 +72,7 @@ Follow [references/delivery-problems.md](references/delivery-problems.md): late 
 - DSers tracking is a stored copy and can lag the carrier's site. Say when the latest event is old.
 - No events yet does not mean the parcel is lost or was never sent.
 - A tracking number given by a buyer cannot be looked up unless it belongs to this DSers account.
-- Before answering about a dispute, a chargeback, a refund, or the buyer's rights, read [references/delivery-problems.md](references/delivery-problems.md). Do not state PayPal, card network, or consumer-law rules from memory. Give each rule you state with its own official link from [references/rules.md](references/rules.md).
+- Before answering about a dispute, a chargeback, a refund, or the buyer's rights, read [references/delivery-problems.md](references/delivery-problems.md). Do not state PayPal, card network, or consumer-law rules from memory. Name the official source of each rule you state, as listed in [references/rules.md](references/rules.md). Do not add a web address for it from memory.
 - Messages to buyers and disputes are drafted for the user to send. The only message this skill can trigger itself is the Shopify tracking email, after agreement.
 
 ## References

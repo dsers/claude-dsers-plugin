@@ -1,11 +1,11 @@
 ---
 name: account-and-stores
-description: "Sets up and checks a dropshipping seller's DSers account from Claude: the official description of DSers and DSers MCP, what DSers can do here, connecting DSers, a health check of the account, connected stores and supplier accounts, connecting a new store or AliExpress or Alibaba.com supplier account, reconnecting a store whose authorization expired, the current plan and what it includes, AI Credits balance and usage, subscription billing and invoices, staff accounts and permissions, and finding the DSers page for something no tool does. Use when the user is getting started with DSers, asks what DSers or DSers MCP is or what it can do, asks about their plan, credits, invoices, or account, wants to connect or reconnect a store, or a store shows a connection problem."
+description: "Sets up and checks a dropshipping seller's DSers account from Claude: the official description of DSers and DSers MCP, what DSers can do here, connecting DSers, a health check of the account, connected stores and supplier accounts, connecting a new store or AliExpress or Alibaba supplier account, reconnecting a store whose authorization expired, the current plan and what it includes, AI Credits balance and usage, subscription billing and invoices, staff accounts and permissions, and finding the DSers page for something no tool does. Use when the user is getting started with DSers, asks what DSers or DSers MCP is or what it can do, asks about their plan, credits, invoices, or account, wants to connect or reconnect a store, or a store shows a connection problem."
 license: MIT
-compatibility: "Requires the DSers connector (https://ai.dsers.com/mcp) and a DSers plan that includes MCP Connection."
+compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.6"
+  version: "0.1.7"
 ---
 
 # Account and stores
@@ -69,7 +69,7 @@ Flag anything that needs action, most urgent first: a store that is not availabl
 ### Connect a store or a supplier account
 
 1. If the user has not named a platform, list the ones not yet connected with `DSers:recommend_apps_to_install` (store platforms, supplier platforms, or both).
-2. After the user picks one and agrees, call `DSers:start_store_connection`. Supplier accounts can be added this way only for AliExpress and Alibaba.com.
+2. After the user picks one and agrees, call `DSers:start_store_connection`. Supplier accounts can be added this way only for AliExpress and Alibaba.
 3. Give the returned link. The user signs in on that platform and approves DSers; the connection is not done until they finish there.
 4. When the user says they are done, check with `DSers:list_stores` and report the new store or account.
 
@@ -84,7 +84,7 @@ Flag anything that needs action, most urgent first: a store that is not availabl
 - **What does my plan include?** `DSers:get_plan_and_credits`. Describe the benefits as returned: allowances and features, not current usage.
 - **Where did my credits go?** `DSers:get_plan_and_credit_billing` with credit usage, by day, week, or month.
 - **Invoices and payments.** `DSers:get_plan_and_credit_billing` with subscription billing to list payments; then invoice download, with the billing and invoice IDs from that list, for a download link.
-- **Changing the plan or buying credits** is done in DSers. Offer the page from `DSers:find_feature_entry`. Do not quote plan prices or compare plans from memory; the [DSers pricing page](https://www.dsers.com/pricing) has them.
+- **Changing the plan or buying credits** is done in DSers. Offer the page from `DSers:find_feature_entry`. Do not quote plan prices or compare plans from memory; the DSers pricing page has them.
 - Payment records for supplier orders are handled in the order-fulfillment skill.
 
 ### Staff and permissions
