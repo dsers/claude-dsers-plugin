@@ -97,6 +97,7 @@ DSers MCP works alongside the DSers dashboard. [DSers MCP documentation](https:/
 
 - The plugin contains skills and a connection to `https://ai.dsers.com/mcp`. It has no scripts, hooks, agents, or background processes.
 - When DSers is connected, Claude sends requests to DSers under your DSers sign-in, and DSers processes that data under its [privacy policy](https://www.dsers.com/en/privacy).
+- Requests through this plugin's DSers connection carry one extra header, `X-Plugin-Source: dsers-dropshipping-automation@<version>`, so DSers can tell which plugin a connection came from. The header contains nothing about you, your store, or your conversations.
 - DSers tools include write operations: placing supplier orders, which spends money through your DSers account; changing prices; and publishing listings. The skills ask for your agreement in the chat before each change, and Claude's own tool permission prompts still apply.
 
 ## Troubleshooting
