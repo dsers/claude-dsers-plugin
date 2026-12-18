@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.8"
+  version: "0.1.9"
 ---
 
 # Order fulfillment
@@ -61,7 +61,6 @@ Call `DSers:list_orders` with `only_count` true, for all stores unless the user 
 
 Copy this checklist into your reply and keep it updated:
 
-```
 Placing orders
 - [ ] 1. List awaiting orders
 - [ ] 2. Diagnose each supplier group
@@ -69,7 +68,6 @@ Placing orders
 - [ ] 4. Preview and get agreement
 - [ ] 5. Place, then check every order
 - [ ] 6. Offer payment
-```
 
 1. **List.** `DSers:list_orders` with `status` awaiting_order. Group the orders by supplier platform and store, because placement and diagnosis work one supplier platform at a time.
 2. **Diagnose.** For each group, call `DSers:diagnose_order_issue` with that `supplier_platform_id` and `status` awaiting_order. An order is ready only when the result says placement is allowed and the check is complete; anything unknown or incomplete is not ready.

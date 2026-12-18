@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection. Some rule types need a plan that includes them."
 metadata:
   author: DSers
-  version: "0.1.8"
+  version: "0.1.9"
 ---
 
 # Profit and pricing
@@ -39,14 +39,12 @@ Find out what each order and product really earns, then set prices that keep it 
 
 ### Profit check: "Am I making money?"
 
-```
 Profit check
 - [ ] 1. Agree the period and stores
 - [ ] 2. Pull orders and DSers profit
 - [ ] 3. Collect the costs DSers does not have
 - [ ] 4. Calculate real profit per order and per product
 - [ ] 5. Report, with fixes
-```
 
 1. Agree the date range, for example the last 30 days, in the account timezone, and which stores.
 2. Page through `DSers:list_orders` for that range until there are no more pages, and say if you stopped early. Each order has revenue (what the customer paid, in the store's currency), supplier cost, and profit. DSers profit is revenue minus supplier cost only. Keep amounts in different currencies apart unless DSers returned a converted amount. Orders with no cost yet, such as unmapped or unplaced ones, have no profit; count them separately.

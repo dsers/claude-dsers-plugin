@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.8"
+  version: "0.1.9"
 ---
 
 # Product publishing
@@ -36,7 +36,6 @@ Take finished products from the Import List to the store, with the settings the 
 
 ## Workflow
 
-```
 Publishing
 - [ ] 1. Choose products and stores
 - [ ] 2. Check products are ready
@@ -45,7 +44,6 @@ Publishing
 - [ ] 5. Publish settings
 - [ ] 6. Preview and get agreement
 - [ ] 7. Publish and report every pair
-```
 
 1. **Choose.** Products from `DSers:list_pre_publish_products`, by name or filter; stores from `DSers:list_stores`. Leave out stores whose status is not available and say why. All products in one publish go to the same stores; split the request when products go to different stores.
 2. **Ready?** For each product, check with `DSers:get_pre_publish_product`: a cleaned-up title (no supplier keyword stuffing), a price on every variant, the variants the seller wants, and stock. List the problems and offer to fix them with the listing-editing skill first. Offer a review of collections, tags, and category; skip it if the user does not want it.

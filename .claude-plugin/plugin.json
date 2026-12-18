@@ -1,8 +1,8 @@
 {
   "name": "dsers-dropshipping-automation",
   "displayName": "DSers",
-  "version": "0.1.8",
-  "description": "Connect your favorite AI client to DSers and move from product discovery to listings, store operations, orders, fulfillment, and delivery tracking — all in one conversation.",
+  "version": "0.1.9",
+  "description": "Product research across AliExpress, Alibaba, 1688, the DSers Verified Agent Network, and TikTok ads, then supplier comparison, store listings, order fulfillment, and delivery tracking — all in one conversation.",
   "author": {
     "name": "DSers",
     "url": "https://www.dsers.com"

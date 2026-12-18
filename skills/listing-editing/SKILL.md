@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.8"
+  version: "0.1.9"
 ---
 
 # Listing editing
@@ -38,14 +38,12 @@ Supplier listings are written for wholesale buyers: stuffed titles, notes to res
 
 ### Clean up one product
 
-```
 Cleaning up a product
 - [ ] 1. Read the product, with its description
 - [ ] 2. Collect facts and flag gaps
 - [ ] 3. Draft the new title, description, variants
 - [ ] 4. Preview before and after, get agreement
 - [ ] 5. Save, then read it back
-```
 
 1. `DSers:get_pre_publish_product` with the description included.
 2. List the product facts from the supplier text and images. Ask the user about anything a claim would need that the facts do not show.
