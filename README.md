@@ -1,6 +1,6 @@
 # DSers
 
-Product research across AliExpress, Alibaba, 1688, the DSers Verified Agent Network, and TikTok ads, then supplier comparison, store listings, order fulfillment, and delivery tracking — all in one conversation.
+Research products on AliExpress, Alibaba, 1688, and TikTok ads, compare suppliers, agents, and shipping costs, publish to your Shopify, Wix, WooCommerce, or eBay store, update prices and inventory, and fulfill and track orders.
 
 This is the DSers plugin for Claude. It connects Claude to [DSers MCP](#dsers-mcp) and adds skills for the daily work of a dropship store: finding products and suppliers, cleaning up and publishing listings, checking profit and pricing rules, keeping supplier mapping working, placing supplier orders, and tracking parcels.
 

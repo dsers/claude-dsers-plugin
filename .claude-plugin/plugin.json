@@ -1,8 +1,8 @@
 {
   "name": "dsers-dropshipping-automation",
-  "displayName": "DSers",
-  "version": "0.1.9",
-  "description": "Product research across AliExpress, Alibaba, 1688, the DSers Verified Agent Network, and TikTok ads, then supplier comparison, store listings, order fulfillment, and delivery tracking — all in one conversation.",
+  "displayName": "DSers — Dropshipping Suppliers, Sourcing & Order Fulfillment",
+  "version": "0.1.10",
+  "description": "Research products on AliExpress, Alibaba, 1688, and TikTok ads, compare suppliers, agents, and shipping costs, publish to your Shopify, Wix, WooCommerce, or eBay store, update prices and inventory, and fulfill and track orders.",
   "author": {
     "name": "DSers",
     "url": "https://www.dsers.com"
