@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.10"
+  version: "0.1.11"
 ---
 
 # Product publishing
